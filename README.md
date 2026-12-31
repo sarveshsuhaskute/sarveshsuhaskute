@@ -66,11 +66,11 @@ Transport booking system on a 21-table BCNF MySQL schema with 31 triggers and at
 
 ### [Linux File Prefetcher](https://github.com/sarveshsuhaskute/ai-file-prefetcher-)
 
-Daemon that traces file access with eBPF, learns sequences with a Markov model and preloads files before they are read.
+Daemon that traces file access with eBPF, learns sequences with a Markov model and preloads files before they are read. It is slower than default Linux on a saturated disk and for programs whose files already fit in memory.
 
 `Python` `BCC` `eBPF` `C`
 
-**99.25% cache hit rate, matching kernel readahead**
+**+32% throughput over default Linux on predictable reads when memory is tight**
 
 </td>
 </tr>
@@ -104,7 +104,7 @@ Also: [LLM Compiler Optimizer](https://github.com/sarveshsuhaskute/compiler-opti
 
 ## ◆ Console
 
-<div align="center"><img src="https://raw.githubusercontent.com/sarveshsuhaskute/sarveshsuhaskute/main/assets/console-accent.svg?v=2" width="100%" alt="Console: Supertech API 850 ms to 120 ms, RouteWise 257x faster queries, prefetcher 99.25% cache hit rate" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/sarveshsuhaskute/sarveshsuhaskute/main/assets/console-accent.svg?v=3" width="100%" alt="Console: Supertech API 850 ms to 120 ms, RouteWise 257x faster queries, prefetcher 32% more throughput than default Linux on predictable reads when memory is tight" /></div>
 
 ## ◆ Stack
 
