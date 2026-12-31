@@ -55,7 +55,7 @@ Crash-safe key-value store built from scratch as an LSM tree: write-ahead log, B
 
 ### [RouteWise](https://github.com/sarveshsuhaskute/RouteWise)
 
-Transport booking system on a 19-table BCNF MySQL schema with 30 triggers and atomic, row-locked seat booking. RBAC, CSRF protection and CI.
+Transport booking system on a 21-table BCNF MySQL schema with 31 triggers and atomic, row-locked seat booking. RBAC, CSRF protection and CI.
 
 `Flask` `MySQL` `Docker` `GitHub Actions`
 
@@ -104,7 +104,7 @@ Also: [LLM Compiler Optimizer](https://github.com/sarveshsuhaskute/compiler-opti
 
 ## ◆ Console
 
-<div align="center"><img src="https://raw.githubusercontent.com/sarveshsuhaskute/sarveshsuhaskute/main/assets/console-accent.svg?v=1" width="100%" alt="Console: Supertech API 850 ms to 120 ms, RouteWise 257x faster queries, prefetcher 99.25% cache hit rate" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/sarveshsuhaskute/sarveshsuhaskute/main/assets/console-accent.svg?v=2" width="100%" alt="Console: Supertech API 850 ms to 120 ms, RouteWise 257x faster queries, prefetcher 99.25% cache hit rate" /></div>
 
 ## ◆ Stack
 
