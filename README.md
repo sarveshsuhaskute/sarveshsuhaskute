@@ -38,6 +38,19 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### [lsmkv](https://github.com/sarveshsuhaskute/lsmkv)
+
+Crash-safe key-value store built from scratch as an LSM tree: write-ahead log, Bloom filters, background compaction and snapshot reads. Tested with simulated power cuts and benchmarked against SQLite.
+
+`Java` `Gradle` `JMH` `GitHub Actions`
+
+**1,024 forced process kills, no confirmed write lost**
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [RouteWise](https://github.com/sarveshsuhaskute/RouteWise)
